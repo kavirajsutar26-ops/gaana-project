@@ -57,8 +57,6 @@ export function playSong(index) {
     
     currentIndex = index;
 
-    console.log(songs[index].url);
-
     currentSong.src = songs[index].url;
     currentSong.play()
     .then(function() {
