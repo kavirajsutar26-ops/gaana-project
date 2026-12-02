@@ -58,7 +58,13 @@ export function playSong(index) {
     currentIndex = index;
 
     currentSong.src = songs[index].url;
-    currentSong.play();
+    currentSong.play()
+    .then(function() {
+        alert("Song successfully playing!");
+    })
+    .catch(function(error) {
+        alert("Error: " + error.message);
+    });
 
     showSongInfo();
 
