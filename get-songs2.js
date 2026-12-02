@@ -54,6 +54,8 @@ export function showSongs(songIndexes) {
 
 // PLAY SONG
 export function playSong(index) {
+
+    alert(songs[index].url);
     
     currentIndex = index;
 
