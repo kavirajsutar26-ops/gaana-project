@@ -1,0 +1,348 @@
+    * {
+        padding: 0;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .main {
+        width: 100%;
+        height: 90vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header {
+        width: 100%;
+        min-height: 70px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 20px;
+        padding: 0 20px;
+        box-sizing: border-box;
+        background-color: #020d27;
+    }
+
+    .logo img {
+        width: 120px;
+        height: auto;
+    }
+
+    .serach {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: min(60vw, 1000px);
+    }
+
+    .searchBar {
+        padding: 10px 20px;
+        border-radius: 20px;
+        border: 1px solid white;
+        background-color: #ffffff1a;
+        color: white;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .serach {
+    position: relative;
+}
+
+#searchResults {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #222;
+    color: white;
+    z-index: 100;
+    border-radius: 8px;
+    max-height: 300px;
+    overflow-y: auto;
+    display: none;
+}
+
+.searchResult {
+    padding: 12px;
+    cursor: pointer;
+}
+
+.searchResult:hover {
+    background: #444;
+}
+
+.searchType {
+    color: #aaa;
+    font-size: 12px;
+    margin-left: 8px;
+}
+
+    .songs {
+        width: 100%;
+        height: 90%;
+        background: linear-gradient(to top, #0c1731ed 0%, #09152e 50%, #020d27ed 100%);
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .album {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .albumHeader {
+        width: 100%;
+        height: 10%;
+        min-height: 45px;
+        margin-left: 184px;
+        display: flex;
+        gap: 9px;
+        align-items: center;
+    }
+
+
+
+    .albumHeaderBtns {
+        padding: 10px;
+        border-radius: 7px;
+        border: none;
+        color: white;
+        background-color: #ffffff47;
+    }
+
+    .albumContent {
+        width: 100%;
+        min-height: 0;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 36px;
+
+        overflow-y: auto;
+    }
+
+    /* Songs list */
+
+    .songItem {
+        width: 80%;
+        min-height: 60px;
+        background-color: #263653;
+        border-radius: 8px;
+
+        display: flex;
+        align-items: center;
+        gap: 20px;
+
+        padding: 0 20px;
+        box-sizing: border-box;
+
+        color: white;
+        cursor: pointer;
+    }
+
+    .songItem:hover {
+        background-color: #394c6b;
+    }
+
+    .songItem span {
+        color: #aaa;
+    }
+
+    .songItem p {
+        font-size: 16px;
+    }
+
+    .card {
+        width: 356px;
+        height: 381px;
+        background-color: rgb(84, 83, 83);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 5px;
+    }
+
+    .img {
+        width: calc(100% - 30px);
+    }
+
+    .img img {
+        width: 326px;
+    }
+
+    .singerName p {
+        color: white;
+    }
+
+    .playbar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 10vh;
+        min-height: 60px;
+        background-color: #0c1731;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .songControls {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 66px;
+        height: 100%;
+    }
+
+    .controlBtn {
+        background: transparent;
+        width: 45px;
+        height: 45px;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #263653;
+    }
+
+    .controlBtn img {
+        width: 28px;
+        height: 28px;
+    }
+
+    #playPause img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .songInfo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 38%;
+        min-width: 0;
+        display: none;
+    }
+
+    .songThumbnail {
+        width: 55px;
+        height: 55px;
+        flex-shrink: 0;
+    }
+
+    .songThumbnail img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .songDetails {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .songTitle {
+        color: white;
+        font-size: 15px;
+        margin-bottom: 5px;
+    }
+
+    /* Singer name moving animation */
+
+    .singerName {
+        overflow: hidden;
+        color: #b5b5b5;
+        font-size: 23px;
+        font-weight: bold;
+    }
+
+    .singerMoving {
+        display: flex;
+        width: max-content;
+        gap: 35px;
+        animation: moveSinger 8s linear infinite;
+    }
+
+    .singerMoving span {
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    @keyframes moveSinger {
+        from {
+            transform: translateX(0);
+        }
+
+        to {
+            transform: translateX(-50%);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .header {
+            justify-content: space-around;
+            gap: 10px;
+            padding: 0 10px;
+        }
+
+        .logo img {
+            width: 80px;
+        }
+
+        .serach {
+            width: 65%;
+        }
+
+        .albumHeader {
+            margin-left: 11px;
+        }
+
+        .albumContent {
+            gap: 12px;
+
+        }
+
+        .card {
+            width: 182px;
+            height: 210px;
+        }
+
+        .img {
+            width: 164px;
+        }
+
+        .img img{
+            width: 164px;
+        }
+
+        .singerName {
+            font-size: 14px;
+        }
+
+        .playbar {
+            justify-content: space-between;
+        }
+
+        .songControls {
+            gap: 13px;
+        }
+    }
