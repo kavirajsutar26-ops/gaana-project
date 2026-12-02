@@ -56,7 +56,7 @@ document.getElementById("albumContent").addEventListener("click", function (e) {
 
 // PLAY PAUSE BUTTON click
 document.getElementById("playPause").addEventListener("click", function () {
-
+    alert("Play button clicked!");
     if (currentSong.paused) {
 
         if (currentSong.src) {
